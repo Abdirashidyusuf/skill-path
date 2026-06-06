@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Home",
+    "path": "/admin/dashboard",
+    "icon": "dashboard",
+    "parentId": null,
+    "displayOrder": 1,
+    "isActive": true
+  },
+  {
+    "title": "Courses",
+    "path": "/admin/courses",
+    "icon": "school",
+    "parentId": null,
+    "displayOrder": 2,
+    "isActive": true
+  },
+  {
+    "title": "Users",
+    "path": "/admin/users",
+    "icon": "people",
+    "parentId": null,
+    "displayOrder": 3,
+    "isActive": true
+  },
+  {
+    "title": "Settings",
+    "path": "/admin/settings",
+    "icon": "settings",
+    "parentId": null,
+    "displayOrder": 4,
+    "isActive": true
+  },
+  {
+    "title": "Home",
+    "path": "/home",
+    "icon": "home",
+    "parentId": null,
+    "displayOrder": 1,
+    "isActive": true
+  },
+  {
+    "title": "Explore",
+    "path": "/explore",
+    "icon": "explore",
+    "parentId": null,
+    "displayOrder": 2,
+    "isActive": true
+  },
+  {
+    "title": "My Learning",
+    "path": "/my-learning",
+    "icon": "book",
+    "parentId": null,
+    "displayOrder": 3,
+    "isActive": true
+  },
+  {
+    "title": "Profile",
+    "path": "/profile",
+    "icon": "person",
+    "parentId": null,
+    "displayOrder": 4,
+    "isActive": true
+  }
+]
+

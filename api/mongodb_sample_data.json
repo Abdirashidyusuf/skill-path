@@ -1,0 +1,152 @@
+{
+  "instructions": "Copy and paste these documents into MongoDB Compass for each collection",
+  
+  "modules": [
+    {
+      "skillPathId": "6934142908d1d81a67edd989",
+      "title": "Introduction to Backend Development",
+      "description": "Learn the fundamentals of server-side programming",
+      "displayOrder": 1
+    },
+    {
+      "skillPathId": "6934142908d1d81a67edd989",
+      "title": "RESTful API Design",
+      "description": "Design and implement REST APIs",
+      "displayOrder": 2
+    },
+    {
+      "skillPathId": "6934142908d1d81a67edd989",
+      "title": "Database Integration",
+      "description": "Connect and interact with databases",
+      "displayOrder": 3
+    },
+    {
+      "skillPathId": "6934143108d1d81a67edd98c",
+      "title": "Database Fundamentals",
+      "description": "Understanding database concepts and SQL",
+      "displayOrder": 1
+    },
+    {
+      "skillPathId": "6934143108d1d81a67edd98c",
+      "title": "Database Optimization",
+      "description": "Performance tuning and optimization techniques",
+      "displayOrder": 2
+    },
+    {
+      "skillPathId": "6934143d08d1d81a67edd98f",
+      "title": "HTML & CSS Basics",
+      "description": "Building the foundation of web pages",
+      "displayOrder": 1
+    },
+    {
+      "skillPathId": "6934143d08d1d81a67edd98f",
+      "title": "JavaScript Fundamentals",
+      "description": "Learn core JavaScript concepts",
+      "displayOrder": 2
+    },
+    {
+      "skillPathId": "6934143d08d1d81a67edd98f",
+      "title": "React Framework",
+      "description": "Build modern user interfaces with React",
+      "displayOrder": 3
+    },
+    {
+      "skillPathId": "6934144608d1d81a67edd992",
+      "title": "Full Stack Architecture",
+      "description": "Understanding full stack application structure",
+      "displayOrder": 1
+    },
+    {
+      "skillPathId": "6934144608d1d81a67edd992",
+      "title": "MERN Stack Development",
+      "description": "Build applications with MongoDB, Express, React, Node.js",
+      "displayOrder": 2
+    },
+    {
+      "skillPathId": "6934144f08d1d81a67edd995",
+      "title": "Graphic Design Basics",
+      "description": "Introduction to visual design principles",
+      "displayOrder": 1
+    },
+    {
+      "skillPathId": "6934144f08d1d81a67edd995",
+      "title": "Video Editing",
+      "description": "Create and edit professional videos",
+      "displayOrder": 2
+    },
+    {
+      "skillPathId": "6934145808d1d81a67edd998",
+      "title": "Network Fundamentals",
+      "description": "Understanding network protocols and architecture",
+      "displayOrder": 1
+    },
+    {
+      "skillPathId": "6934145808d1d81a67edd998",
+      "title": "Network Security",
+      "description": "Implementing secure network configurations",
+      "displayOrder": 2
+    }
+  ],
+
+  "menus": [
+    {
+      "title": "Dashboard",
+      "path": "/dashboard",
+      "icon": "dashboard",
+      "parentId": null,
+      "displayOrder": 1,
+      "isActive": true
+    },
+    {
+      "title": "Skills",
+      "path": "/skills",
+      "icon": "skills",
+      "parentId": null,
+      "displayOrder": 2,
+      "isActive": true
+    },
+    {
+      "title": "My Progress",
+      "path": "/progress",
+      "icon": "progress",
+      "parentId": null,
+      "displayOrder": 3,
+      "isActive": true
+    },
+    {
+      "title": "Profile",
+      "path": "/profile",
+      "icon": "profile",
+      "parentId": null,
+      "displayOrder": 4,
+      "isActive": true
+    },
+    {
+      "title": "Settings",
+      "path": "/settings",
+      "icon": "settings",
+      "parentId": null,
+      "displayOrder": 5,
+      "isActive": true
+    }
+  ],
+
+  "note": "For Resources, UserResourceStatus, UserSkillEnrollment, and ActivityLog, you need to:",
+  "note2": "1. First insert Modules and get their _id values",
+  "note3": "2. Then insert Resources using those module _id values",
+  "note4": "3. Create a test user first, then use that user _id for other collections",
+  "note5": "4. Use the actual _id values from your database when inserting related documents"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,185 @@
+{
+	"info": {
+		"_postman_id": "skill-paths-collection",
+		"name": "Skill Paths - Insert 6 Skills",
+		"description": "Collection to insert 6 skill paths into the database",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Backend",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Backend\",\n  \"slug\": \"backend\",\n  \"description\": \"Manage server-side logic and data\",\n  \"iconName\": \"backend\",\n  \"isActive\": true\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/skill-paths",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"skill-paths"
+					]
+				}
+			}
+		},
+		{
+			"name": "2. Database Administrator",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Database Administrator\",\n  \"slug\": \"database-administrator\",\n  \"description\": \"Administer and optimize databases\",\n  \"iconName\": \"database_administrator\",\n  \"isActive\": true\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/skill-paths",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"skill-paths"
+					]
+				}
+			}
+		},
+		{
+			"name": "3. Frontend",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Frontend\",\n  \"slug\": \"frontend\",\n  \"description\": \"Craft interactive user interfaces\",\n  \"iconName\": \"frontend\",\n  \"isActive\": true\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/skill-paths",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"skill-paths"
+					]
+				}
+			}
+		},
+		{
+			"name": "4. Full Stack",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Full Stack\",\n  \"slug\": \"full-stack\",\n  \"description\": \"Master both frontend and backend\",\n  \"iconName\": \"fullstack\",\n  \"isActive\": true\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/skill-paths",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"skill-paths"
+					]
+				}
+			}
+		},
+		{
+			"name": "5. Multimedia",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Multimedia\",\n  \"slug\": \"multimedia\",\n  \"description\": \"Create and edit digital content\",\n  \"iconName\": \"multimedia\",\n  \"isActive\": true\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/skill-paths",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"skill-paths"
+					]
+				}
+			}
+		},
+		{
+			"name": "6. Networking",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Networking\",\n  \"slug\": \"networking\",\n  \"description\": \"Design and manage network systems\",\n  \"iconName\": \"networking\",\n  \"isActive\": true\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/skill-paths",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"skill-paths"
+					]
+				}
+			}
+		}
+	]
+}
+
+
+
+
+
+
+
